@@ -1,0 +1,1 @@
+Aprendemos mais a mexer com os códigos básicos, mas aprendemos principalmente a utilizar o bootstrap, com as classes de div. O bootstrap abrange uma variedade de opções que pode facilitar muito a criação de um site com uma boa estética e funcionalidade.
